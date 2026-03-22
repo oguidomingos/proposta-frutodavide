@@ -1,0 +1,100 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-50: #f0fdf4;
+  --color-brand-100: #dcfce7;
+  --color-brand-200: #bbf7d0;
+  --color-brand-300: #86efac;
+  --color-brand-400: #22c55e;
+  --color-brand-500: #0B3D2E;
+  --color-brand-600: #093326;
+  --color-brand-700: #07291E;
+  --color-brand-800: #051F16;
+  --color-brand-900: #03150E;
+  --color-brand-950: #020B07;
+  --color-accent: #BB9417;
+  --color-accent-light: #D4AD2E;
+  --color-accent-dark: #9A7A12;
+  --color-wine: #B82E5C;
+  --color-wine-dark: #8A2245;
+  --color-wine-light: #D44A76;
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #030712;
+  color: #d1d5db;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #111827;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #374151;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #4b5563;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulse-glow-green {
+  0%, 100% {
+    box-shadow: 0 0 20px rgba(11, 61, 46, 0.4);
+  }
+  50% {
+    box-shadow: 0 0 40px rgba(11, 61, 46, 0.7);
+  }
+}
+
+@keyframes pulse-glow-gold {
+  0%, 100% {
+    box-shadow: 0 0 20px rgba(187, 148, 23, 0.3);
+  }
+  50% {
+    box-shadow: 0 0 40px rgba(187, 148, 23, 0.6);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.8s ease-out forwards;
+  opacity: 0;
+}
+
+.delay-1 { animation-delay: 0.1s; }
+.delay-2 { animation-delay: 0.2s; }
+.delay-3 { animation-delay: 0.3s; }
+.delay-4 { animation-delay: 0.4s; }
+.delay-5 { animation-delay: 0.5s; }
+
+.glow-btn {
+  animation: pulse-glow-green 2s ease-in-out infinite;
+}
+
+.glow-btn-gold {
+  animation: pulse-glow-gold 2s ease-in-out infinite;
+}
