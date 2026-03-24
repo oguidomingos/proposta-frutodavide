@@ -352,12 +352,12 @@ function App() {
               <div className="w-3 h-3 rounded-full bg-yellow-500/60" />
               <div className="w-3 h-3 rounded-full bg-green-500/60" />
               <div className="flex-1 bg-gray-800 rounded-md mx-4 px-3 py-1.5 text-xs text-gray-400 text-center">
-                frondavide-vision.lovable.app
+                frondavide-vision.vercel.app
               </div>
             </div>
             <div className="relative w-full" style={{ paddingBottom: '62.5%' }}>
               <iframe
-                src="https://frondavide-vision.lovable.app/"
+                src="https://frondavide-vision.vercel.app/"
                 title="Fruto Da Vide — Site Preview"
                 className="absolute inset-0 w-full h-full border-0"
                 loading="lazy"
